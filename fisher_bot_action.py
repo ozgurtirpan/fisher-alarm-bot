@@ -42,7 +42,7 @@ FETCH_INTERVAL = "1h"     # Saatlik mumlar
 LOOKBACK_PERIOD = "10d"   # Donchian 20 için yeterli geçmiş
 ENTRY_LEN = 20            # Giriş kanalı
 EXIT_LEN = 10             # Stop kanalı
-SCAN_LAST_BARS = 3        # Son kaç kapanmış mum taransın (GitHub gecikirse sinyal kaçmasın)
+SCAN_LAST_BARS = 12        # Son kaç kapanmış mum taransın (GitHub gecikirse sinyal kaçmasın)
 STATE_FILE = "state.json"
 LOCAL_TZ = "Europe/Istanbul"
 
