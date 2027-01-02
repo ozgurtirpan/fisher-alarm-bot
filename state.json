@@ -6,8 +6,8 @@
   "AVAXUSD:short_stop": "2027-01-01T13:00:00+00:00",
   "NATGAS:short_stop": "2026-12-29T09:00:00-05:00",
   "NATGAS:buy_entry": "2026-12-29T09:00:00-05:00",
-  "AVAXUSD:sell_entry": "2027-01-01T22:00:00+00:00",
-  "AVAXUSD:long_stop": "2027-01-01T21:00:00+00:00",
+  "AVAXUSD:sell_entry": "2027-01-02T00:00:00+00:00",
+  "AVAXUSD:long_stop": "2027-01-02T00:00:00+00:00",
   "NATGAS:long_stop": "2026-12-31T08:00:00-05:00",
   "NATGAS:sell_entry": "2026-12-31T08:00:00-05:00"
 }
